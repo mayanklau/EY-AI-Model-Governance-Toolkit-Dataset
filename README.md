@@ -13,7 +13,7 @@ The dataset archive is distributed as a GitHub release asset:
 Direct download URL:
 
 ```text
-https://github.com/mayanklau/EY-AI-Model-Governace-Toolkit-Dataset-/releases/download/deep-signals-v1/deep-signals.zip
+https://github.com/mayanklau/EY-AI-Model-Governance-Toolkit-Dataset/releases/download/deep-signals-v1/deep-signals.zip
 ```
 
 ## Usage
@@ -21,7 +21,7 @@ https://github.com/mayanklau/EY-AI-Model-Governace-Toolkit-Dataset-/releases/dow
 Configure the provenance kit to use this archive:
 
 ```bash
-export PROVENANCEKIT_HF_DEEP_SIGNALS_URL=https://github.com/mayanklau/EY-AI-Model-Governace-Toolkit-Dataset-/releases/download/deep-signals-v1/deep-signals.zip
+export PROVENANCEKIT_HF_DEEP_SIGNALS_URL=https://github.com/mayanklau/EY-AI-Model-Governance-Toolkit-Dataset/releases/download/deep-signals-v1/deep-signals.zip
 provenancekit download-deepsignals-fingerprint
 ```
 
